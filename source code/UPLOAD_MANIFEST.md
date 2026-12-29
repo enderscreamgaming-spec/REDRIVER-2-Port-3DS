@@ -1,6 +1,6 @@
 # Included files
 
-- .gitignore
+- .gitignore 
 - README.md
 - GITHUB_UPLOAD_CHECKLIST.md
 - docs\3ds-port.md
