@@ -12,12 +12,10 @@
 - Full game playable at about 10 fps
 - Runs on Old 3DS
 
-## WARNING :
+## V.1.5 features
 
-- This is an alpha port, so some optimisations are still to be done.
-- Currently, the game run at around **10-15 FPS** for the moment
-- It has been tested in an **Old 3DS**, performance may be better on **New 3DS**
-- It is recommended to launch the game with the **Homebrew Launcher started from the Rosalina Menu**.
+- Full game playable at about 30 fps
+- Runs at 30 fps on Old 3ds
 
 # How to install and launch REDRIVER 2 3DS
 
