@@ -1,0 +1,37 @@
+; REDRIVER2 PSX vertex shader
+; v0 = position (float2, screen pixels), v1 = color (ubyte4, 0..255),
+; v2 = texcoord (float2, normalized)
+
+.fvec projMtx[4]
+
+.constf myconst(0.0, 1.0, 0.0, 0.00392156862745)
+.alias  zeros myconst.xxxx
+.alias  ones  myconst.yyyy
+.alias  colorScale myconst.wwww
+
+.out outpos position
+.out outcol color
+.out outtc0 texcoord0
+
+.in inpos v0
+.in incol v1
+.in intc  v2
+
+.entry main
+.proc main
+	; r0 = vec4(inpos.xy, 0, 1)
+	mov r0.xy, inpos
+	mov r0.z,  zeros
+	mov r0.w,  ones
+
+	; outpos = projMtx * r0
+	dp4 outpos.x, projMtx[0], r0
+	dp4 outpos.y, projMtx[1], r0
+	dp4 outpos.z, projMtx[2], r0
+	dp4 outpos.w, projMtx[3], r0
+
+	mul outcol, colorScale, incol
+	mov outtc0, intc
+
+	end
+.end
