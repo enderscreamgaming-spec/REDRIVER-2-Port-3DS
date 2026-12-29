@@ -75,8 +75,8 @@ Found a bug?
 Thanks for opening an Issue by specifying your 3DS model, the port version, and what happened.
 
 ----
-**Enderscream Port Studio™**
+**Enderscream™**
 
-( Yeah, I'm all alone in the studio lol )
+
 
 
