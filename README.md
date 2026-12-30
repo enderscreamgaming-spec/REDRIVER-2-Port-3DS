@@ -55,7 +55,7 @@ SD:/3ds/redriver2/Driver2
 2. Launch **REDRIVER 2 3DS**.
 3. If the game does not start correctly, try launching the Homebrew Launcher from the **Rosalina Menu**.
 
-Enjoy playing REDRIVER 2 on Nintendo 3DS!
+Enjoy playing Driver 2 on Nintendo 3DS!
 
 *(This is an alpha version. Performance and stability may improve in future releases.)*
 
