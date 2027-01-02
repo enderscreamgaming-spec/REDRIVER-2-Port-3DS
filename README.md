@@ -46,6 +46,27 @@ The startup checks specifically look for these files, in addition to other data
 necessary game files for the missions. ```text DRIVER2/ DATA/FEFONT.BNK GFX/FONT2.FNT GFX/LOADCHIC.TIM GFX/LOADHAVA.TIM GFX/LOADVEGA.TIM GFX/LOADRIO.TIM GFX/SPLASH1N.TIM or SPLASH1P.TIM LANG/EN_GAME.LTXT LANG/EN_MISSION.LTXT LEVELS/CHICAGO.LEV LEVELS/HAVANA.LEV LEVELS/VEGAS.LEV LEVELS/RIO.LEV ``` Keep the entire data folder, including the other files and subfolders. The above files are not an exhaustive list of the game. ## 3. Copy to the SD 1. Turn off the console before removing the SD card, then insert it into your computer. 2. Copy the contents of `REDRIVER2_SD` to the root of the SD, or manually create the following structure. ```text SD:/ 3ds/ redriver2/ DRIVER2/ DATA/ GFX/ LANG/ LEVELS/ config.dat (if already present) progress.dat (if already present) ``` Avoid `DRIVER2/DRIVER2/` and `DRIVER2/data/DRIVER2/`. The program reads directly from `SD:/3ds/redriver2/DRIVER2/`. ## 4. Install the program ### With a CIA 1. Copy the Old 3DS `.cia` to the SD, for example in
 `cias/`. 2. Properly eject the SD and put it back in the console. 3. Open FBI, select **SD**, then `cias/` and the CIA file. 4. Choose the CIA installation option. Keep the file if you want to keep it on the SD. 5. Go back to the HOME menu and launch REDRIVER2. The data is still needed on the SD after installation. ### With a 3DSX file 1. Copy the provided `.3dsx` to `SD:/3ds/redriver2/`. 2. Eject the SD, put it back in the console, and launch the Homebrew Launcher. 3. Select REDRIVER2. Make sure you’re using the correct copy if multiple versions are installed.
 
+## 3. Copy to the SD
+
+1. Turn off the console before removing the SD card, then insert it into your computer.
+2. Copy the contents of `REDRIVER2_SD` to the root of the SD, or manually create the following folder structure : `SD:/3ds/redriver2/DRIVER2/`
+
+## 4. Install the Program
+
+### Using a CIA
+
+1. Copy the Old 3DS `.cia` to the SD card, for example into `cias/`.
+2. Safely eject the SD card and put it back in the console.
+3. Open FBI, select **SD**, then `cias/` and the CIA file.
+4. Choose the CIA installation option. Keep the file if you want to keep it on the SD card.
+5. Go back to the HOME menu and launch REDRIVER2. The data is still needed on the SD card after installation.
+
+### Using a 3DSX File
+
+1. Copy the provided `.3dsx` into `SD:/3ds/redriver2/`.
+2. Eject the SD card, put it back in the console, and launch the Homebrew Launcher.
+3. Select REDRIVER2. Make sure you’re using the correct copy if multiple versions are installed.
+
 ## LEGAL NOTICE : 
 
 - Im not affiliated with Reflection or Ubisoft, This project does not include any copyrighted game files. 
