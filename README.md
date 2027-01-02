@@ -27,37 +27,24 @@
 
 ## Installation
 
-1. Download the latest release from GitHub:
+## 1. Prepare the files
 
-https://github.com/enderscreamgaming-spec/REDRIVER-2-Port-3DS/releases
+- The program `REDRIVER2-o3ds-v51.cia` for installation with FBI, or a compatible `.3dsx` file for the Homebrew Launcher if available in your package.
+- The full Driver 2 data from your game copy, in a `DRIVER2` folder compatible with the port. The CIA alone does not include this data.
+- An SD card with enough free space, and a computer to copy the files to it.
 
-2. Extract the downloaded files.
+Keep a backup of the SD card before replacing an old version, especially the `config.dat` and `progress.dat` files in `3ds/redriver2/` if they exist.
 
-3. Copy the redriver2_3ds.3dsx to:
+## 2. Prepare the Game Data
 
-```
-SD:/3ds/
-```
+1. Unzip the ZIP file on your computer.
+2. Open `Convertir.bat` and select your disk image. A `.cue` file alone does not contain the data.
+3. The script creates `REDRIVER2_SD/3ds/redriver2/DRIVER2/` next to the script. If it finds a `DRIVER2` folder at the root of the disk, it extracts that; otherwise, it extracts the root of the disk.
+4. Check the contents before copying. This tool extracts the raw files and does not convert internal formats. A PS1 image may not contain the PC files expected by this port. If the files below are missing, you need to get the compatible data from your copy of the game. Renaming files is not enough.
 
-4. Create the files redriver2 ( in 3ds ) and Driver2 ( in redriver2 )
-
-```
-SD:/3ds/redriver2/Driver2
-```
-5. Copy your Driver 2 game files into Driver2
-
-
-**If the folder does not exist, create it manually.**
-
-## Launching the game
-
-1. Open the **Homebrew Launcher**.
-2. Launch **REDRIVER 2 3DS**.
-3. If the game does not start correctly, try launching the Homebrew Launcher from the **Rosalina Menu**.
-
-Enjoy playing Driver 2 on Nintendo 3DS!
-
-*(This is an alpha version. Performance and stability may improve in future releases.)*
+The startup checks specifically look for these files, in addition to other data
+necessary game files for the missions. ```text DRIVER2/ DATA/FEFONT.BNK GFX/FONT2.FNT GFX/LOADCHIC.TIM GFX/LOADHAVA.TIM GFX/LOADVEGA.TIM GFX/LOADRIO.TIM GFX/SPLASH1N.TIM or SPLASH1P.TIM LANG/EN_GAME.LTXT LANG/EN_MISSION.LTXT LEVELS/CHICAGO.LEV LEVELS/HAVANA.LEV LEVELS/VEGAS.LEV LEVELS/RIO.LEV ``` Keep the entire data folder, including the other files and subfolders. The above files are not an exhaustive list of the game. ## 3. Copy to the SD 1. Turn off the console before removing the SD card, then insert it into your computer. 2. Copy the contents of `REDRIVER2_SD` to the root of the SD, or manually create the following structure. ```text SD:/ 3ds/ redriver2/ DRIVER2/ DATA/ GFX/ LANG/ LEVELS/ config.dat (if already present) progress.dat (if already present) ``` Avoid `DRIVER2/DRIVER2/` and `DRIVER2/data/DRIVER2/`. The program reads directly from `SD:/3ds/redriver2/DRIVER2/`. ## 4. Install the program ### With a CIA 1. Copy the Old 3DS `.cia` to the SD, for example in
+`cias/`. 2. Properly eject the SD and put it back in the console. 3. Open FBI, select **SD**, then `cias/` and the CIA file. 4. Choose the CIA installation option. Keep the file if you want to keep it on the SD. 5. Go back to the HOME menu and launch REDRIVER2. The data is still needed on the SD after installation. ### With a 3DSX file 1. Copy the provided `.3dsx` to `SD:/3ds/redriver2/`. 2. Eject the SD, put it back in the console, and launch the Homebrew Launcher. 3. Select REDRIVER2. Make sure you’re using the correct copy if multiple versions are installed.
 
 ## LEGAL NOTICE : 
 
